@@ -1,4 +1,4 @@
-# Variant Chat 1.0.7
+# Variant Chat 1.0.8
 
 Chat tabs, emojis, private messages and role badges for Valheim.
 
@@ -10,6 +10,6 @@ Use Roles beside Style to choose a public badge. Server admins and the local hos
 
 Requires BepInExPack Valheim 5.4.2350 or later. Install the same version on the server and clients. Both players need the mod for DMs.
 
-Built for Valheim 1.0.15 on Windows. Groups, Guilds and BetterChat are optional.
+Built for Valheim 1.0.32 on Windows. Groups, Guilds and BetterChat are optional.
 
 [Download and guide](https://github.com/VariantCreator/VariantChat)

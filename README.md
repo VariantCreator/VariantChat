@@ -63,7 +63,7 @@ All roles start **Hidden**. Public roles appear in the player menu; hidden roles
 
 Settings and role lists are stored in `BepInEx/config/Variant Chat/`. Role lists accept **one SteamID64 per line**, including offline players.
 
-Built for **Valheim 1.0.15 on Windows**, using keyboard and mouse.
+Built for **Valheim 1.0.32 on Windows**, using keyboard and mouse.
 
 **Groups, Guilds and BetterChat are optional.** Avoid running another chat UI replacement alongside Variant Chat.
 

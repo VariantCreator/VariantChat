@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.8
+
+* Updated for Valheim 1.0.32.
+
 ## 1.0.7
 
 - Fixed mention detection and added player suggestions when typing @.
